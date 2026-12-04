@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>CHEEZO - Love at First Bite</title>
+
+
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+
+  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" href="css/mycss">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+
+    <a href="#" class="logo">CHEEZO</a>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+
+    <label for="menu-toggle" class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+    <nav class="nav-links">
+      <a href="#Home" class="active">Home</a>
+      <a href="#About" class="active">About</a>
+      <a href="#Menu" class="active">Menu</a>
+      <a href="#Reviews" class="active">Reviews</a>
+      <a href="#Contacts" class="active">Contacts</a>
+    </nav>
+
+    <div class="search-box">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <input type="search" placeholder="Search">
+    </div>
+
+  </header>
+
+
+  <!-- HERO SECTION -->
+  <main class="hero" id="Home">
+
+    <!-- LEFT SIDE -->
+    <div class="hero-content">
+
+      <h1>Love at First Bite.</h1>
+
+      <p>
+        Your favorite slices, topped with love,
+        melted cheese, and a little bit of pure
+        happiness.
+      </p>
+      <div class="hero-buttons">
+
+        <a href="#Contacts" class="btn order-btn">
+          Order now
+        </a>
+
+        <a href="#Menu" class="btn menu-btn">
+          View menu
+        </a>
+
+      </div>
+    </div>
+
+
+    <!-- hero-image-->
+    <div class="hero-image">
+
+      <div class="pizza-wrapper">
+
+        <img src="img/complete.jpeg" alt="Fresh pepperoni pizza" class="pizza-image">
+
+      </div>
+    </div>
+
+    <!-- PIZZA -->
+
+
+    </div>
+
+  </main>
+
+
+
+
+  <!-- ABOUT SECTION -->
+  <section class="about-section" id="About">
+    <div class="container">
+
+      <div class="about-row">
+
+        <!-- LEFT: ABOUT TEXT -->
+        <div class="about-text-column">
+          <div class="about-content">
+
+            <span class="about-label">ABOUT CHEEZO</span>
+
+            <h2>
+              Our Story
+              <span>& Passion</span>
+            </h2>
+
+            <p class="about-paragraph">
+              At Cheezo, our story began with a simple love
+              for pizza and the happiness that comes with
+              sharing good food. We believe that every slice
+              brings people together, creates beautiful
+              memories and makes ordinary moments special.
+            </p>
+
+            <p class="about-paragraph">
+              Our passion is to serve delicious, freshly
+              prepared pizzas made with quality ingredients,
+              rich flavours and plenty of love. From our
+              golden crusts to our irresistible melted cheese,
+              every pizza is crafted to give you a taste
+              worth coming back for.
+            </p>
+
+            <a href="#menu" class="about-btn">
+              Explore Our Menu <span>→</span>
+            </a>
+
+          </div>
+        </div>
+
+        <!-- RIGHT: PIZZA IMAGE -->
+        <div class="about-image-column">
+          <div class="about-image-wrapper">
+            <img src="img/pizza-about.jpeg" alt="Delicious Cheezo pizza" class="about-image">
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- END ABOUT SECTION -->
+
+  <!-- menu -->
+  <section class="pizza-menu-section" id="Menu">
+
+    <!-- Decorative ingredients -->
+    <img src="images/tomato.png" class="ingredient tomato-left" alt="">
+    <img src="images/basil.png" class="ingredient basil-left" alt="">
+    <img src="images/mushroom.png" class="ingredient mushroom-right" alt="">
+    <img src="images/tomato.png" class="ingredient tomato-right" alt="">
+    <img src="images/basil.png" class="ingredient basil-right" alt="">
+
+    <div class="container-fluid px-lg-4">
+
+      <!-- Heading -->
+      <div class="menu-heading text-center">
+
+        <div class="menu-label">
+          <span></span>
+          OUR MENU
+          <span></span>
+        </div>
+
+        <h1>
+          Delicious Pizzas<br>
+          <span>for Every Craving</span>
+        </h1>
+
+        <div class="heading-underline"></div>
+
+        <p>
+          Fresh ingredients. Irresistible flavours. Made with love.
+        </p>
+
+      </div>
+
+      <!-- Pizza Cards -->
+      <div class="row g-4 menu-grid">
+
+        <!-- Pepperoni -->
+        <div class="col-lg-4 col-md-6">
+          <div class="pizza-card">
+            <div class="pizza-image">
+              <img src="img/paqparommi.jpg" alt="Pepperoni Pizza">
+            </div>
+            <div class="pizza-info">
+              <h3>Pepperoni Pizza</h3>
+              <p>Classic pepperoni,<br>extra cheese.</p>
+              <h4>₦14,000</h4>
+              <a href="#" class="order-btn">Order Now <span>→</span></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Veggie -->
+        <div class="col-lg-4 col-md-6">
+          <div class="pizza-card">
+            <div class="pizza-image">
+              <img src="img/vegiee delight.jpg" alt="Veggie Delight">
+            </div>
+            <div class="pizza-info">
+              <h3>Veggie Delight</h3>
+              <p>Fresh veggies,<br>rich flavour.</p>
+              <h4>₦12,000</h4>
+              <a href="#" class="order-btn">Order Now <span>→</span></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Meat Lovers -->
+        <div class="col-lg-4 col-md-6">
+          <div class="pizza-card">
+            <div class="pizza-image">
+              <img src="img/meatlovers.jpg" alt="Meat Lovers Pizza">
+            </div>
+            <div class="pizza-info">
+              <h3>Meat Lovers</h3>
+              <p>A hearty mix of<br>premium meats.</p>
+              <h4>₦16,000</h4>
+              <a href="#" class="order-btn">Order Now <span>→</span></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Supreme -->
+        <div class="col-lg-4 col-md-6">
+          <div class="pizza-card">
+            <div class="pizza-image">
+              <img src="img/supreme pizza.jpg" alt="Supreme Pizza">
+            </div>
+            <div class="pizza-info">
+              <h3>Supreme Pizza</h3>
+              <p>The ultimate<br>pizza experience.</p>
+              <h4>₦12,000</h4>
+              <a href="#" class="order-btn">Order Now <span>→</span></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hawaiian -->
+        <div class="col-lg-4 col-md-6">
+          <div class="pizza-card">
+            <div class="pizza-image">
+              <img src="img/hawaian pizza.jpg" alt="Hawaiian Pizza">
+            </div>
+            <div class="pizza-info">
+              <h3>Hawaiian Pizza</h3>
+              <p>Ham & pineapple<br>perfection.</p>
+              <h4>₦16,000</h4>
+              <a href="#" class="order-btn">Order Now <span>→</span></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Margherita -->
+        <div class="col-lg-4 col-md-6">
+          <div class="pizza-card">
+            <div class="pizza-image">
+              <img src="img/marfgherita pizza.jpg" alt="Margherita Pizza">
+            </div>
+            <div class="pizza-info">
+              <h3>Margherita</h3>
+              <p>Simple. Fresh.<br>Delicious.</p>
+              <h4>₦13,000</h4>
+              <a href="#" class="order-btn">Order Now <span>→</span></a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Footer text -->
+      <div class="menu-footer">
+        <span></span>
+        <p>CHEEZO · MADE WITH LOVE</p>
+        <span></span>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- carousels -->
+  <!-- CHEEZO REVIEWS CAROUSEL -->
+  <div id="Reviews" class="carousel slide">
+
+    <div class="carousel-inner">
+
+      <!-- FIRST SLIDE: THREE REVIEWS -->
+      <div class="carousel-item active">
+        <div class="row g-4 justify-content-center">
+
+          <div class="col-lg-4">
+            <div class="cheez-review-card">
+              <div class="cheez-review-stars">★★★★★</div>
+              <p>"Cheezo never disappoints! The pizza is always fresh,
+                cheesy and absolutely delicious."</p>
+              <div class="cheez-review-customer">
+                <img src="img/ing-1.jpeg" alt="Sarah">
+                <div>
+                  <h5>Sarah Johnson</h5>
+                  <small>Loyal Customer</small>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="cheez-review-card">
+              <div class="cheez-review-stars">★★★★★</div>
+              <p>"Absolutely amazing! The taste, quality and service
+                are top-notch. Cheezo is my favourite!"</p>
+              <div class="cheez-review-customer">
+                <img src="img/img-2.jpeg" alt="Michael">
+                <div>
+                  <h5>Michael Brown</h5>
+                  <small>Regular Customer</small>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="cheez-review-card">
+              <div class="cheez-review-stars">★★★★★</div>
+              <p>"I love Cheezo! The pizzas are delicious and
+                the delivery is always fast."</p>
+              <div class="cheez-review-customer">
+                <img src="img/img-3.jpeg" alt="Chinwe">
+                <div>
+                  <h5>Chinwe Okafor</h5>
+                  <small>Happy Customer</small>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- SECOND SLIDE: THREE MORE REVIEWS -->
+      <div class="carousel-item">
+        <div class="row g-4 justify-content-center">
+
+          <div class="col-lg-4">
+            <div class="cheez-review-card">
+              <div class="cheez-review-stars">★★★★★</div>
+              <p>"Add another customer review here."</p>
+              <div class="cheez-review-customer">
+                <img src="img/img-4.jpeg" alt="Customer">
+                <div>
+                  <h5>Customer Four</h5>
+                  <small>Happy Customer</small>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="cheez-review-card">
+              <div class="cheez-review-stars">★★★★★</div>
+              <p>"Add another customer review here."</p>
+              <div class="cheez-review-customer">
+                <img src="img/img-5.jpeg" alt="Customer">
+                <div>
+                  <h5>Customer Five</h5>
+                  <small>Loyal Customer</small>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="cheez-review-card">
+              <div class="cheez-review-stars">★★★★★</div>
+              <p>"Add another customer review here."</p>
+              <div class="cheez-review-customer">
+                <img src="img/customer-6.jpg" alt="Customer">
+                <div>
+                  <h5>Customer Six</h5>
+                  <small>Regular Customer</small>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+    <!-- PREVIOUS BUTTON -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#cheezReviewCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+
+    <!-- NEXT BUTTON -->
+    <button class="carousel-control-next" type="button" data-bs-target="#cheezReviewCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+
+  </div>
+
+
+  <!-- CONTACT SECTION -->
+  <section class="cheez-contact-section" id="Contacts">
+    <div class="container">
+      <div class="row align-items-center g-5">
+
+        <!-- LEFT SIDE -->
+        <div class="col-lg-5">
+          <div class="cheez-contact-label">🍕 GET IN TOUCH</div>
+
+          <h2 class="cheez-contact-title">
+            Contact <span>Us</span>
+          </h2>
+
+          <p class="cheez-contact-intro">
+            We'd love to hear from you! Reach out to us
+            for orders, inquiries or any feedback.
+          </p>
+
+          <!-- PHONE -->
+          <div class="cheez-contact-info">
+            <div class="cheez-contact-icon">☎</div>
+            <div>
+              <h5>Phone Number</h5>
+              <p>+234 090 3926 0988</p>
+            </div>
+          </div>
+
+          <!-- EMAIL -->
+          <div class="cheez-contact-info">
+            <div class="cheez-contact-icon">✉</div>
+            <div>
+              <h5>Email Address</h5>
+              <p>contact@chioma.com</p>
+            </div>
+          </div>
+
+          <!-- LOCATION -->
+          <div class="cheez-contact-info">
+            <div class="cheez-contact-icon">📍</div>
+            <div>
+              <h5>Our Location</h5>
+              <p>Anambra,Awka Nigeria</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- CENTRE PIZZA IMAGE -->
+        <div class="col-lg-2 cheez-contact-pizza">
+          <img src="img/complete.jpeg" alt="Delicious Cheezo pizza">
+        </div>
+
+        <!-- RIGHT SIDE: CONTACT FORM -->
+        <div class="col-lg-5">
+          <div class="cheez-contact-form">
+
+            <h3>💬 Send Us a Message</h3>
+            <p>Fill out the form below and we'll get back to you shortly.</p>
+
+            <form>
+              <div class="row g-3">
+
+                <div class="col-md-6">
+                  <input type="text" class="form-control" placeholder="♟ Your Name *" required>
+                </div>
+
+                <div class="col-md-6">
+                  <input type="email" class="form-control" placeholder="✉ Your Email *" required>
+                </div>
+
+                <div class="col-12">
+                  <input type="text" class="form-control" placeholder="◆ Subject *" required>
+                </div>
+
+                <div class="col-12">
+                  <textarea class="form-control" rows="4" placeholder="💬 Your Message *" required></textarea>
+                </div>
+
+                <div class="col-12">
+                  <button type="submit" class="cheez-contact-button">
+                    Send Message &nbsp; ➤
+                  </button>
+                </div>
+
+              </div>
+            </form>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="cheez-contact-slogan">
+      Good Pizza. Great Mood.
+    </div>
+  </section>
+
+  <footer class="cheez-footer">
+    <div class="container">
+      <div class="row gy-4 align-items-center">
+
+        <!-- CHEEZO BRAND -->
+        <div class="col-lg-3 col-md-6 text-center text-lg-start">
+          <h2 class="cheez-footer-logo">CHEEZO.</h2>
+          <p>Freshly baked, full of flavour,<br>
+            and made with love.</p>
+        </div>
+
+        <!-- QUICK LINKS -->
+        <div class="col-lg-2 col-md-6">
+          <h5>Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="#Home">Home</a></li>
+            <li><a href="#About">About</a></li>
+            <li><a href="#Menu">Menu</a></li>
+            <li><a href="#Reviews">Reviews</a></li>
+            <li><a href="#Contacts">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- SHOP CONTACT -->
+        <div class="col-lg-3 col-md-6">
+          <h5>Shop Contact</h5>
+          <ul class="footer-links">
+            <li><a href="#Menu">Shop Online</a></li>
+            <li><a href="tel:+23409039260988">+234 090 3926 0988</a></li>
+            <li><a href="mailto:contact@chioma.com">contact@chioma.com</a></li>
+            <li>Anambra, Awka, Nigeria</li>
+          </ul>
+        </div>
+
+        <!-- FOLLOW US -->
+        <div class="col-lg-2 col-md-6">
+          <h5>Follow Us</h5>
+          <div class="footer-socials">
+            <a href="#">f</a>
+            <a href="#">◎</a>
+            <a href="#">X</a>
+            <a href="#">▶</a>
+          </div>
+        </div>
+
+        <!-- PIZZA IMAGE -->
+        <div class="col-lg-2 text-center">
+          <img src="img/footer-pizza.png" alt="Cheezo delicious pizza" class="footer-pizza">
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 CHEEZO. All Rights Reserved.</p>
+        <p>Made with ♥ for pizza lovers.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BOOTSTRAP JAVASCRIPT -->
+  <script src="js/bootstrap.bundle.js"></script>
+
+</body>
+
+</html>
