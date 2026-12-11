@@ -5,9 +5,9 @@ html {
 #home,
 #about,
 #menu,
-#reviews,
+#review,
 #contact {
-    scroll-margin-top: 7.5rem;
+    /* scroll-margin-top: 7.5rem; */
 }
 
 * {
@@ -24,9 +24,7 @@ body {
     overflow-x: hidden;
 }
 
-/* =========================
-   NAVBAR
-========================= */
+   /* NAVBAR */
 
 .navbar {
     position: fixed;
@@ -113,9 +111,7 @@ body {
     opacity: 1;
 }
 
-/* =========================
-   HERO SECTION
-========================= */
+   /* HERO SECTION */
 
 .hero {
     width: 100%;
@@ -275,9 +271,7 @@ padding: 110px 6.8% 50px;
 }
 
 
-/* ==========================
-   ABOUT SECTION
-========================== */
+   /* ABOUT SECTION */
 
 .about-section {
     background-color: #FFAD9E;
@@ -391,9 +385,7 @@ padding: 110px 6.8% 50px;
     border-radius: 25px;
 }
 
-/* ===========================
-   PIZZA MENU SECTION
-=========================== */
+  /* PIZZA MENU SECTION */
 
 .pizza-menu-section {
     background: #ffa991;
@@ -540,11 +532,12 @@ padding: 110px 6.8% 50px;
     gap: 10px;
     background: #a92819;
     color: white;
-    padding: 13px 23px;
-    border-radius: 50px;
+    padding: 0.6rem 1rem;
+    border-radius: 30px;
+    width: fit-content;
     text-decoration: none;
     font-weight: 700;
-    font-size: 16px;
+    font-size: 0.9rem;
     white-space: nowrap;
     transition: .3s ease;
 }
@@ -639,9 +632,13 @@ padding: 110px 6.8% 50px;
 
 .cheez-review-card {
   background: #fff3e9;
+  width: 92%;
+  margin-left: auto;
+  margin-right: auto;
   border-radius: 22px;
   padding: 30px;
   min-height: 300px;
+  margin-top: 2rem;
   box-shadow: 0 8px 20px rgba(0,0,0,0.1);
 }
 
@@ -853,6 +850,7 @@ padding: 110px 6.8% 50px;
     list-style: none;
     padding: 0;
     margin: 0;
+    /* text-decoration: none; */
 }
 
 .footer-links li {
@@ -868,7 +866,7 @@ padding: 110px 6.8% 50px;
 
 .footer-links a:hover {
     color: #B51B12;
-    text-decoration: underline;
+    text-decoration: none;
 }
 
 /* SOCIAL LINKS */
@@ -968,9 +966,8 @@ padding: 110px 6.8% 50px;
     font-size: 14px;
   }
 }
-/* ===========================
-   TABLET RESPONSIVENESS
-=========================== */
+
+   /* TABLET RESPONSIVENESS */
 
 @media (max-width: 991px) {
 
@@ -1009,9 +1006,7 @@ padding: 110px 6.8% 50px;
     }
 }
 
-/* ===========================
-   MOBILE RESPONSIVENESS
-=========================== */
+   /* MOBILE RESPONSIVENESS */
 
 @media (max-width: 575px) {
 
@@ -1133,9 +1128,9 @@ padding: 110px 6.8% 50px;
         height: 320px;
     }
 }
-/* =========================
-   MOBILE RESPONSIVENESS
-========================= */
+
+   /* MOBILE RESPONSIVENESS */
+
 
 @media (max-width: 768px) {
 
